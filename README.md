@@ -14,6 +14,8 @@
 - **上游许可证**：GNU GPL v3
 - **本项目性质**：上游的修改版（衍生作品）
 - **本项目许可证**：GNU GPL v3（随附 [LICENSE](LICENSE)）
+- **版权与归属说明**：见 [NOTICE](NOTICE)
+- **逐文件改动清单**：见 [MODIFICATIONS.md](MODIFICATIONS.md)
 - **修改说明**：新增 `ZVP_PROFILE_CAL_ONLY` 构建开关、独立源列表、专用 version script；裁剪 UI 与非校色模块；加固偏好原子写与 `cal.cfg` 删除错误传播。
 - **非官方声明**：本项目与上游作者无关，不代表上游立场，不获上游认可。
 

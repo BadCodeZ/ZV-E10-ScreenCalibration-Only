@@ -1,0 +1,39 @@
+# NOTICE
+
+本仓库是第三方修改版，不是上游官方发布。
+
+## 上游作品
+
+- 项目：ZVE10-Plugin
+- 作者：Nolan <nolan262825@gmail.com>
+- 仓库：https://github.com/nolan2628/ZVE10-Plugin
+- 许可证：GNU General Public License v3.0
+- 本修改版基线提交：`07512df60e9c1f2a5ef437fa505661b7800c5eef`
+
+## 本修改版
+
+- 名称：ZV-E10 屏幕校色（仅校色版）
+- 性质：基于上述上游作品的衍生修改版
+- 许可证：GNU General Public License v3.0（见 `LICENSE`）
+- 维护者：本仓库所有者（BadCodeZ）
+- 关系声明：与上游作者无关，不获上游认可，不代表上游立场
+
+## 版权归属
+
+- 上游代码、资源与文档的版权归 Nolan 及上游贡献者所有。
+- 本修改版新增与修改部分的版权归本仓库所有者所有。
+- 整体仍按 GNU GPL v3.0 分发，不附加额外限制。
+
+## 商标与机型说明
+
+- "Sony"、"ZV-E10"、"ILCE-ZV-E10" 为 Sony 集团商标，仅用于说明兼容机型。
+- 本项目与 Sony 无关，未获 Sony 认可或授权。
+
+## 未包含的第三方组件
+
+本仓库不包含 dino 系列插件（ZV-E10-Custom-LUT、ZV-E10-Mods）的任何源码或二进制。
+共存说明见 `docs/coexistence-dino.md`，相关组件需从各自上游仓库获取并遵守其许可。
+
+## 第三方子模块
+
+`third_party/camtool`、`third_party/lvgl`、`third_party/pmca` 以上游子模块形式引用，其版权与许可归各自项目所有。
