@@ -64,4 +64,5 @@ python tools/verify_elf_abi.py build-arm-cal/libzve10plugin.so
 ## 状态
 
 - 已在一代 ZV-E10 固件 2.02 完成实机验证：安装、校色功能、息屏恢复、`ZVP_OFF` 禁用、`ZVP_UNINSTALL` 卸载、重装恢复。
-- 未与 dino Custom LUT 联合验证。
+- 已与 dino Custom LUT 和 dino ZV-E10-Mods（exposure + 5GHz）完成三组件共存实机验证，见 [docs/coexistence-dino.md](docs/coexistence-dino.md)。
+- dino 组件分阶段安装步骤见 [docs/dino-install-runbook.md](docs/dino-install-runbook.md)。
