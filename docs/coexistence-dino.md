@@ -35,7 +35,7 @@
 
 `/setting/zvm/zvm.cfg`：`exposure=1`、`wifi_5g=1`、`wifi_b=2`、`wifi_c=22`
 
-`/setting/zvc/cal.cfg`：88 B，MD5 `21bee2845bedde7ebf62d6f83e884bda`（安装前后完全一致）
+`/setting/zvc/cal.cfg`：88 B，安装前后 MD5 一致（未被 dino 组件覆盖）
 
 `/usr/lib/CautionConfig.so`：原厂，字节 `20`（未被改动）
 
