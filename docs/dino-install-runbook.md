@@ -18,22 +18,22 @@
 ## 1. 固定参数
 
 ```text
-SESSION_DIR   = D:\DSHworkpace\ZVE10研究\toolkit-sessions\cal-lut-install
-CLIENT        = D:\DSHworkpace\ZVE10研究\zv-e10-toolkit\linux\host\zve10_terminal_client.py
-PMCA          = D:\DSHworkpace\ZVE10研究\zv-e10-toolkit\linux\vendor\Sony-PMCA-RE
-PYTHON        = D:\DSHworkpace\ZVE10研究\toolchain\venv\Scripts\python.exe
-LUT_REPO      = D:\DSHworkpace\ZVE10研究\dino2048-ZV-E10-Custom-LUT
-MODS_REPO     = D:\DSHworkpace\ZVE10研究\dino2048-ZV-E10-Mods
+SESSION_DIR   = D:\DSHworkplace\ZVE10研究\toolkit-sessions\cal-lut-install
+CLIENT        = D:\DSHworkplace\ZVE10研究\zv-e10-toolkit\linux\host\zve10_terminal_client.py
+PMCA          = D:\DSHworkplace\ZVE10研究\zv-e10-toolkit\linux\vendor\Sony-PMCA-RE
+PYTHON        = D:\DSHworkplace\ZVE10研究\toolchain\venv\Scripts\python.exe
+LUT_REPO      = D:\DSHworkplace\ZVE10研究\dino2048-ZV-E10-Custom-LUT
+MODS_REPO     = D:\DSHworkplace\ZVE10研究\dino2048-ZV-E10-Mods
 ```
 
 ## 2. 启动会话（相机连上后）
 
 ```powershell
-$env:PYTHONPATH = "D:\DSHworkpace\ZVE10研究\zv-e10-toolkit\linux\vendor\Sony-PMCA-RE"
-& "D:\DSHworkpace\ZVE10研究\toolchain\venv\Scripts\python.exe" -B `
-  "D:\DSHworkpace\ZVE10研究\zv-e10-toolkit\linux\host\zve10_terminal_server.py" serve `
+$env:PYTHONPATH = "D:\DSHworkplace\ZVE10研究\zv-e10-toolkit\linux\vendor\Sony-PMCA-RE"
+& "D:\DSHworkplace\ZVE10研究\toolchain\venv\Scripts\python.exe" -B `
+  "D:\DSHworkplace\ZVE10研究\zv-e10-toolkit\linux\host\zve10_terminal_server.py" serve `
   --backend terminal --firmware 2.02 --driver libusb `
-  --session-dir "D:\DSHworkpace\ZVE10研究\toolkit-sessions\cal-lut-install" `
+  --session-dir "D:\DSHworkplace\ZVE10研究\toolkit-sessions\cal-lut-install" `
   --idle-timeout 3600 --owner-authorized-write
 ```
 
@@ -82,7 +82,7 @@ ls -la /setting/zvm
   --session-dir "$SESSION_DIR" `
   --toolkit-client "$CLIENT" `
   --python $PYTHON `
-  --config "D:\DSHworkpace\ZVE10研究\toolkit-sessions\zvm-stage1-both-off.cfg"
+  --config "D:\DSHworkplace\ZVE10研究\toolkit-sessions\zvm-stage1-both-off.cfg"
 ```
 
 验收：冷启动后 dino LUT 与校色版均正常，无异常。
@@ -92,7 +92,7 @@ ls -la /setting/zvm
 ```powershell
 & $PYTHON -B "$MODS_REPO\tools\install.py" install `
   --session-dir "$SESSION_DIR" --toolkit-client "$CLIENT" --python $PYTHON `
-  --config "D:\DSHworkpace\ZVE10研究\toolkit-sessions\zvm-stage2-exposure.cfg"
+  --config "D:\DSHworkplace\ZVE10研究\toolkit-sessions\zvm-stage2-exposure.cfg"
 ```
 
 验收：曝光页出现 Min SS 等新增项，且不影响滤镜与校色。
@@ -102,7 +102,7 @@ ls -la /setting/zvm
 ```powershell
 & $PYTHON -B "$MODS_REPO\tools\install.py" install `
   --session-dir "$SESSION_DIR" --toolkit-client "$CLIENT" --python $PYTHON `
-  --config "D:\DSHworkpace\ZVE10研究\toolkit-sessions\zvm-stage3-wifi5g.cfg"
+  --config "D:\DSHworkplace\ZVE10研究\toolkit-sessions\zvm-stage3-wifi5g.cfg"
 ```
 
 验收：网络菜单出现 2.4G/5G 频段切换；Nolan 校色版不触碰 WiFi。
